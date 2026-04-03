@@ -1,0 +1,21 @@
+{
+  "app": {
+    "compileSdkVersion": 12,
+    "compatibleSdkVersion": 12,
+    "buildToolVersion": "5.0.0.25"
+  },
+  "modules": [
+    {
+      "name": "entry",
+      "srcPath": "./entry",
+      "targets": [
+        {
+          "name": "default",
+          "applyToProducts": [
+            "default"
+          ]
+        }
+      ]
+    }
+  ]
+}
