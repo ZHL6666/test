@@ -1,0 +1,16 @@
+{
+  "string": [
+    {
+      "name": "module_desc",
+      "value": "A classic Breakout game"
+    },
+    {
+      "name": "EntryAbility_desc",
+      "value": "Breakout Game Entry Ability"
+    },
+    {
+      "name": "EntryAbility_label",
+      "value": "Breakout Game"
+    }
+  ]
+}
